@@ -1,0 +1,4 @@
+repository "DoorGame/DoorGame@20067521452780@cloud"
+  path "/"
+    br "/main"
+    co "/main"
